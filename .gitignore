@@ -1,0 +1,42 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.coverage*
+*.sqlite*
+/latest.png
+/my-run*.json
+/runs/
+/archive/
+*.pending
+.venv-*/
+.ruff_cache/
+build/
+dist/
+
+# uv
+.uv/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local state
+vestige.db
+vestige.db-*
+/vestige-store/
+.pytest_cache/
+.env
+.omh/
+
+# Vendored-from reference clones (separate upstream repos)
+reference/
+NotoSansCJK-VF.ttf.ttc
+
+.env
+*key*
+artifacts/spoken/audio/.generating
+artifacts/spoken/**/*.part
+artifacts/spoken/*.part

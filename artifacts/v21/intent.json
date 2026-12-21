@@ -1,0 +1,77 @@
+{
+  "scope": "Assistant judgments against references fixed before capture. Preserve action, subject and qualifiers; accept idiomatic equivalents.",
+  "rows": [
+    {
+      "id": 1,
+      "big": true,
+      "small": false,
+      "why": "Invitation fits a welcome. Wait changes the action."
+    },
+    {
+      "id": 2,
+      "big": false,
+      "small": false,
+      "why": "Restroom and train both change the station destination."
+    },
+    {
+      "id": 3,
+      "big": true,
+      "small": false,
+      "why": "The small model omits water."
+    },
+    {
+      "id": 4,
+      "big": true,
+      "small": false,
+      "why": "The small model loses the direction."
+    },
+    {
+      "id": 5,
+      "big": false,
+      "small": false,
+      "why": "Strict reference requires a shared day off. The Korean subject is implicit. The larger model chose I, the smaller model omitted rest."
+    },
+    {
+      "id": 6,
+      "big": true,
+      "small": true,
+      "why": "Both ask for window closure."
+    },
+    {
+      "id": 7,
+      "big": true,
+      "small": true,
+      "why": "Both convey current rain."
+    },
+    {
+      "id": 8,
+      "big": true,
+      "small": false,
+      "why": "The small model returned commentary instead of a translation."
+    },
+    {
+      "id": 9,
+      "big": true,
+      "small": false,
+      "why": "The small model turns a habit into timing."
+    },
+    {
+      "id": 10,
+      "big": true,
+      "small": false,
+      "why": "The small model drops the repeated-call detail."
+    },
+    {
+      "id": 11,
+      "big": true,
+      "small": true,
+      "why": "Both ask for price."
+    },
+    {
+      "id": 12,
+      "big": true,
+      "small": true,
+      "why": "Both ask for a short wait."
+    }
+  ]
+}

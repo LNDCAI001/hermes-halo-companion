@@ -1,0 +1,601 @@
+{
+  "arm": "base",
+  "run": "study-base-dfb262aa59",
+  "manual_ms": 0,
+  "prefix": false,
+  "standby": false,
+  "model": "qwen3:8b",
+  "rows": [
+    {
+      "ko": "어서 오세요.",
+      "commit": 24464.902632,
+      "vad_end": 24464.227766,
+      "stt_region": "us-central1",
+      "mt_start": 24464.9046838,
+      "translation": 24465.2332478,
+      "first_translation": 24465.2332478,
+      "en": "Please come in.",
+      "request": 24465.2332603,
+      "context_start": 24463.066917,
+      "context_ready": 24463.1615595,
+      "tts_start": 24465.2448043,
+      "tts_region": "asia-southeast1",
+      "chunk": 24465.426231,
+      "device": 24465.430663,
+      "final": 24466.1711349,
+      "id": 1,
+      "index": 0,
+      "start": 24463.447683,
+      "fixture_end": 24464.562245499998,
+      "rms100": 24464.2486181,
+      "rms600": 24464.2075688,
+      "commits": [
+        {
+          "text": "어서 오세요.",
+          "at": 24464.902632
+        }
+      ],
+      "mismatch": false,
+      "early": false
+    },
+    {
+      "ko": "물 좀 주세요.",
+      "partial": 24467.6797141,
+      "commit": 24468.0611742,
+      "vad_end": 24467.3702745,
+      "stt_region": "us-central1",
+      "mt_start": 24468.0617338,
+      "translation": 24468.4383567,
+      "first_translation": 24468.4383567,
+      "en": "Give me some water.",
+      "request": 24468.438382,
+      "context_start": 24468.4384182,
+      "context_ready": 24468.5180709,
+      "tts_start": 24468.6211615,
+      "tts_region": "asia-southeast1",
+      "chunk": 24468.7879194,
+      "device": 24468.7898301,
+      "final": 24469.7658989,
+      "id": 3,
+      "index": 1,
+      "start": 24466.4289874,
+      "fixture_end": 24467.682862399997,
+      "rms100": 24467.3906955,
+      "rms600": 24467.3490037,
+      "commits": [
+        {
+          "text": "물 좀 주세요.",
+          "at": 24468.0611742
+        }
+      ],
+      "mismatch": false,
+      "early": false
+    },
+    {
+      "ko": "비가 오고 있어요.",
+      "partial": 24471.2389313,
+      "commit": 24471.8396216,
+      "vad_end": 24471.1329064,
+      "stt_region": "us-central1",
+      "mt_start": 24471.8401747,
+      "translation": 24472.2017004,
+      "first_translation": 24472.2017004,
+      "en": "It's raining.",
+      "request": 24472.2017332,
+      "context_start": 24472.2017786,
+      "context_ready": 24472.2119879,
+      "tts_start": 24472.2189212,
+      "tts_region": "asia-southeast1",
+      "chunk": 24472.3780371,
+      "device": 24472.383602,
+      "final": 24473.0036596,
+      "id": 7,
+      "index": 2,
+      "start": 24470.01207,
+      "fixture_end": 24471.451695,
+      "rms100": 24471.1520064,
+      "rms600": 24471.1132058,
+      "commits": [
+        {
+          "text": "비가 오고 있어요.",
+          "at": 24471.8396216
+        }
+      ],
+      "mismatch": false,
+      "early": false
+    },
+    {
+      "ko": "얼마예요?",
+      "partial": 24474.4774462,
+      "commit": 24474.6773247,
+      "vad_end": 24473.9360614,
+      "stt_region": "us-central1",
+      "mt_start": 24474.677857,
+      "translation": 24475.0134003,
+      "first_translation": 24475.0134003,
+      "en": "How much is it?",
+      "request": 24475.013437,
+      "context_start": 24475.0135166,
+      "context_ready": 24475.0260594,
+      "tts_start": 24475.1347019,
+      "tts_region": "asia-southeast1",
+      "chunk": 24475.3043858,
+      "device": 24475.3114485,
+      "final": 24476.05558,
+      "id": 11,
+      "index": 3,
+      "start": 24473.2544549,
+      "fixture_end": 24474.2297049,
+      "rms100": 24473.9558556,
+      "rms600": 24473.9360333,
+      "commits": [
+        {
+          "text": "얼마예요?",
+          "at": 24474.6773247
+        }
+      ],
+      "mismatch": false,
+      "early": false
+    },
+    {
+      "ko": "오늘은 쉬어요.",
+      "commit": 24477.8497016,
+      "vad_end": 24477.2020567,
+      "stt_region": "us-central1",
+      "mt_start": 24477.8502591,
+      "translation": 24478.2135165,
+      "first_translation": 24478.2135165,
+      "en": "Today I'll rest.",
+      "request": 24478.2135557,
+      "context_start": 24478.162291,
+      "context_ready": 24478.1735677,
+      "tts_start": 24478.2242518,
+      "tts_region": "asia-southeast1",
+      "chunk": 24478.389494,
+      "device": 24478.3938203,
+      "final": 24479.2835447,
+      "id": 5,
+      "index": 4,
+      "start": 24476.3019548,
+      "fixture_end": 24477.509392300002,
+      "rms100": 24477.2426452,
+      "rms600": 24477.1620963,
+      "commits": [
+        {
+          "text": "오늘은 쉬어요.",
+          "at": 24477.8497016
+        }
+      ],
+      "mismatch": false,
+      "early": false
+    },
+    {
+      "ko": "지금 출발할까요?",
+      "partial": 24480.9491403,
+      "commit": 24481.3543643,
+      "vad_end": 24480.6867629,
+      "stt_region": "us-central1",
+      "mt_start": 24481.3547935,
+      "translation": 24481.8008029,
+      "first_translation": 24481.8008029,
+      "en": "Shall we leave now?",
+      "request": 24481.8008453,
+      "context_start": 24481.8008986,
+      "context_ready": 24481.8942079,
+      "tts_start": 24481.9017064,
+      "tts_region": "asia-southeast1",
+      "chunk": 24482.0806497,
+      "device": 24482.0872594,
+      "final": 24483.1590898,
+      "id": 8,
+      "index": 5,
+      "start": 24479.5264793,
+      "fixture_end": 24481.0125418,
+      "rms100": 24480.6866805,
+      "rms600": 24480.6665275,
+      "commits": [
+        {
+          "text": "지금 출발할까요?",
+          "at": 24481.3543643
+        }
+      ],
+      "mismatch": false,
+      "early": false
+    },
+    {
+      "ko": "내일 다시 전화할게요.",
+      "partial": 24484.6272644,
+      "commit": 24485.4417706,
+      "vad_end": 24484.7187969,
+      "stt_region": "us-central1",
+      "mt_start": 24485.4419973,
+      "translation": 24485.9167946,
+      "first_translation": 24485.9167946,
+      "en": "I'll call you again tomorrow.",
+      "request": 24485.9168338,
+      "context_start": 24485.9168729,
+      "context_ready": 24485.9631973,
+      "tts_start": 24486.000339,
+      "tts_region": "asia-southeast1",
+      "chunk": 24486.1905089,
+      "device": 24486.1958554,
+      "final": 24487.5640141,
+      "id": 10,
+      "index": 6,
+      "start": 24483.398372,
+      "fixture_end": 24485.0701845,
+      "rms100": 24484.7395924,
+      "rms600": 24484.6985723,
+      "commits": [
+        {
+          "text": "내일 다시 전화할게요.",
+          "at": 24485.4417706
+        }
+      ],
+      "mismatch": false,
+      "early": false
+    },
+    {
+      "ko": "여기 어디예요?",
+      "partial": 24489.0311067,
+      "commit": 24489.4387069,
+      "vad_end": 24488.670066,
+      "stt_region": "us-central1",
+      "mt_start": 24489.4389124,
+      "translation": 24489.8977736,
+      "first_translation": 24489.8977736,
+      "en": "Where am I?",
+      "request": 24489.8978088,
+      "context_start": 24489.8978443,
+      "context_ready": 24489.9930793,
+      "tts_start": 24490.0008863,
+      "tts_region": "asia-southeast1",
+      "chunk": 24490.1750851,
+      "device": 24490.1827336,
+      "final": 24490.6964558,
+      "id": 2,
+      "index": 7,
+      "start": 24487.8093816,
+      "fixture_end": 24489.0168191,
+      "rms100": 24488.6890091,
+      "rms600": 24488.6700387,
+      "commits": [
+        {
+          "text": "여기 어디예요?",
+          "at": 24489.4387069
+        }
+      ],
+      "mismatch": true,
+      "early": false
+    },
+    {
+      "ko": "왼쪽으로 가세요.",
+      "partial": 24492.168896,
+      "commit": 24492.5800906,
+      "vad_end": 24491.9877963,
+      "stt_region": "us-central1",
+      "mt_start": 24492.5802189,
+      "translation": 24492.9082275,
+      "first_translation": 24492.9082275,
+      "en": "Go left.",
+      "request": 24492.9082849,
+      "context_start": 24492.9083246,
+      "context_ready": 24492.9579272,
+      "tts_start": 24492.9647592,
+      "tts_region": "asia-southeast1",
+      "chunk": 24493.1264454,
+      "device": 24493.1302099,
+      "final": 24493.6448217,
+      "id": 4,
+      "index": 8,
+      "start": 24490.946976,
+      "fixture_end": 24492.3401635,
+      "rms100": 24491.9877211,
+      "rms600": 24491.9676829,
+      "commits": [
+        {
+          "text": "왼쪽으로 가세요.",
+          "at": 24492.5800906
+        }
+      ],
+      "mismatch": false,
+      "early": false
+    },
+    {
+      "ko": "창문을 닫아 주세요.",
+      "partial": 24495.1188983,
+      "commit": 24495.7187721,
+      "vad_end": 24495.1119165,
+      "stt_region": "us-central1",
+      "mt_start": 24495.7189872,
+      "translation": 24496.0531096,
+      "first_translation": 24496.0531096,
+      "en": "Close the window, please.",
+      "request": 24496.0531548,
+      "context_start": 24496.0532041,
+      "context_ready": 24496.0655247,
+      "tts_start": 24496.074107,
+      "tts_region": "asia-southeast1",
+      "chunk": 24496.2447581,
+      "device": 24496.2546387,
+      "final": 24497.445679,
+      "id": 6,
+      "index": 9,
+      "start": 24493.8915519,
+      "fixture_end": 24495.3776144,
+      "rms100": 24495.1118631,
+      "rms600": 24495.072283,
+      "commits": [
+        {
+          "text": "창문을 닫아 주세요.",
+          "at": 24495.7187721
+        }
+      ],
+      "mismatch": false,
+      "early": false
+    },
+    {
+      "ko": "잠깐만 기다려 주세요.",
+      "partial": 24498.9110042,
+      "commit": 24499.7348079,
+      "vad_end": 24499.0335026,
+      "stt_region": "us-central1",
+      "mt_start": 24499.7349296,
+      "translation": 24500.2105824,
+      "first_translation": 24500.2105824,
+      "en": "Wait a moment, please.",
+      "request": 24500.2106455,
+      "context_start": 24500.2106796,
+      "context_ready": 24500.3058168,
+      "tts_start": 24500.3180378,
+      "tts_region": "asia-southeast1",
+      "chunk": 24500.4924113,
+      "device": 24500.4999724,
+      "final": 24501.6218008,
+      "id": 12,
+      "index": 10,
+      "start": 24497.6927112,
+      "fixture_end": 24499.225211200002,
+      "rms100": 24499.0734872,
+      "rms600": 24499.0334724,
+      "commits": [
+        {
+          "text": "잠깐만 기다려 주세요.",
+          "at": 24499.7348079
+        }
+      ],
+      "mismatch": false,
+      "early": false
+    },
+    {
+      "ko": "어서 오세요.",
+      "commit": 24503.3117884,
+      "vad_end": 24502.6563542,
+      "stt_region": "us-central1",
+      "mt_start": 24503.31197,
+      "translation": 24503.6025974,
+      "first_translation": 24503.6025974,
+      "en": "Please come in.",
+      "request": 24503.6026259,
+      "context_start": 24503.6026557,
+      "context_ready": 24503.647348,
+      "tts_start": 24503.6838994,
+      "tts_region": "asia-southeast1",
+      "chunk": 24503.84979,
+      "device": 24503.8525774,
+      "final": 24504.5549213,
+      "id": 1,
+      "index": 11,
+      "start": 24501.8759687,
+      "fixture_end": 24502.990531199997,
+      "rms100": 24502.6763607,
+      "rms600": 24502.6378112,
+      "commits": [
+        {
+          "text": "어서 오세요.",
+          "at": 24503.3117884
+        }
+      ],
+      "mismatch": false,
+      "early": false
+    },
+    {
+      "ko": "커피는 안 마셔요.",
+      "partial": 24506.0393344,
+      "commit": 24506.6334346,
+      "vad_end": 24505.9418773,
+      "stt_region": "us-central1",
+      "mt_start": 24506.6341777,
+      "translation": 24507.0252706,
+      "first_translation": 24507.0252706,
+      "en": "I don't drink coffee.",
+      "request": 24507.0252919,
+      "context_start": 24507.0253136,
+      "context_ready": 24507.1217234,
+      "tts_start": 24507.1334834,
+      "tts_region": "asia-southeast1",
+      "chunk": 24507.3018965,
+      "device": 24507.3110725,
+      "final": 24508.2055215,
+      "id": 9,
+      "index": 12,
+      "start": 24504.8005308,
+      "fixture_end": 24506.1937183,
+      "rms100": 24505.9817162,
+      "rms600": 24505.9010469,
+      "commits": [
+        {
+          "text": "커피는 안 마셔요.",
+          "at": 24506.6334346
+        }
+      ],
+      "mismatch": false,
+      "early": false
+    }
+  ],
+  "output_latency": 0.026125,
+  "cold": {
+    "n": 1,
+    "unique": 1,
+    "stats": {
+      "fixture_device": {
+        "n": 1,
+        "p50": 868.42,
+        "p95": 868.42,
+        "max": 868.42
+      },
+      "rms_device": {
+        "n": 1,
+        "p50": 1202.9,
+        "p95": 1202.9,
+        "max": 1202.9
+      },
+      "rms100_device": {
+        "n": 1,
+        "p50": 1182.04,
+        "p95": 1182.04,
+        "max": 1182.04
+      },
+      "rms600_device": {
+        "n": 1,
+        "p50": 1223.09,
+        "p95": 1223.09,
+        "max": 1223.09
+      },
+      "fixture_commit": {
+        "n": 1,
+        "p50": 340.39,
+        "p95": 340.39,
+        "max": 340.39
+      },
+      "mt": {
+        "n": 1,
+        "p50": 328.56,
+        "p95": 328.56,
+        "max": 328.56
+      },
+      "gap": {
+        "n": 1,
+        "p50": 11.56,
+        "p95": 11.56,
+        "max": 11.56
+      },
+      "setup": {
+        "n": 1,
+        "p50": 94.64,
+        "p95": 94.64,
+        "max": 94.64
+      },
+      "request_device": {
+        "n": 1,
+        "p50": 197.4,
+        "p95": 197.4,
+        "max": 197.4
+      },
+      "send_chunk": {
+        "n": 1,
+        "p50": 181.43,
+        "p95": 181.43,
+        "max": 181.43
+      },
+      "chunk_device": {
+        "n": 1,
+        "p50": 4.43,
+        "p95": 4.43,
+        "max": 4.43
+      }
+    },
+    "hits": 0,
+    "attempts": 0,
+    "early": 0,
+    "split": 0,
+    "mismatch": 0
+  },
+  "warm": {
+    "n": 12,
+    "unique": 12,
+    "stats": {
+      "fixture_device": {
+        "n": 12,
+        "p50": 1078.23,
+        "p95": 1274.76,
+        "max": 1274.76
+      },
+      "rms_device": {
+        "n": 12,
+        "p50": 1372.29,
+        "p95": 1512.67,
+        "max": 1512.67
+      },
+      "rms100_device": {
+        "n": 12,
+        "p50": 1342.47,
+        "p95": 1493.72,
+        "max": 1493.72
+      },
+      "rms600_device": {
+        "n": 12,
+        "p50": 1392.72,
+        "p95": 1512.69,
+        "max": 1512.69
+      },
+      "fixture_commit": {
+        "n": 12,
+        "p50": 374.95,
+        "p95": 509.6,
+        "max": 509.6
+      },
+      "mt": {
+        "n": 12,
+        "p50": 369.94,
+        "p95": 475.65,
+        "max": 475.65
+      },
+      "gap": {
+        "n": 12,
+        "p50": 92.22,
+        "p95": 182.8,
+        "max": 182.8
+      },
+      "setup": {
+        "n": 12,
+        "p50": 47.96,
+        "p95": 96.41,
+        "max": 96.41
+      },
+      "request_device": {
+        "n": 12,
+        "p50": 281.97,
+        "p95": 351.45,
+        "max": 351.45
+      },
+      "send_chunk": {
+        "n": 12,
+        "p50": 169.05,
+        "p95": 190.17,
+        "max": 190.17
+      },
+      "chunk_device": {
+        "n": 12,
+        "p50": 6.09,
+        "p95": 9.88,
+        "max": 9.88
+      }
+    },
+    "hits": 0,
+    "attempts": 0,
+    "early": 0,
+    "split": 0,
+    "mismatch": 1
+  },
+  "frames": 1389,
+  "underruns": 0,
+  "regions": [
+    [
+      "us-central1"
+    ],
+    [
+      "asia-southeast1"
+    ]
+  ]
+}

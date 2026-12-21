@@ -1,0 +1,65 @@
+{
+  "method": "Single assistant visual annotation. Read the end of the final coherent vowel bands on scripts/endpoint_plots.py spectrograms, ignoring residual low-frequency hum. Nearest 10 ms from sample zero. No runtime RMS, transcript or device timestamps are inputs to the plots. Estimates, not human ground truth.",
+  "clips": [
+    {
+      "id": 1,
+      "sha256": "750797f77cc4957ff4f1c07dfe37f4f30f47bbc595c6c77a4a7572d20aad4674",
+      "end_ms": 790
+    },
+    {
+      "id": 2,
+      "sha256": "be1a86cb4372988fcf64fd23c8cfb58b857bb95d1e2874a1ef0d5e7bff551222",
+      "end_ms": 890
+    },
+    {
+      "id": 3,
+      "sha256": "250b09d2561252dbad1539a30ed6adf9702af42cf39e4b1c131d1eb3557f56dd",
+      "end_ms": 960
+    },
+    {
+      "id": 4,
+      "sha256": "5533ffd46ded86ebcb4c6b7936f1bd6c1ee5dd53b47ec575949a4b71d3cac52d",
+      "end_ms": 1060
+    },
+    {
+      "id": 5,
+      "sha256": "b58268eb508f35b7c9faa18a09a90843187f8e49cee90e1321f4cc4577539d0e",
+      "end_ms": 980
+    },
+    {
+      "id": 6,
+      "sha256": "02c96d2ea715cf9f2d40f576e44a546dce2cab9f9e0cb700f8da2caf122c54f7",
+      "end_ms": 1240
+    },
+    {
+      "id": 7,
+      "sha256": "720a16412c5b07cd2846deba2a8dcc439e85b2135b4e26b22b6f2c6ad856dc8c",
+      "end_ms": 1170
+    },
+    {
+      "id": 8,
+      "sha256": "fc0ade95c7dbc52a1ebcabaf100552ec31763e9b795031ec54b660048c926387",
+      "end_ms": 1140
+    },
+    {
+      "id": 9,
+      "sha256": "5ca0c8f1e5d790bf6d96f0f4f168147dafac26c3fbdb22238bfb2bf266ca9f04",
+      "end_ms": 1190
+    },
+    {
+      "id": 10,
+      "sha256": "ab96c01bdeb2905134a82575cea8e5395d69601b3a8f4ab79b04b1f86a7fdffc",
+      "end_ms": 1340
+    },
+    {
+      "id": 11,
+      "sha256": "51634f8fdbf5de1618d9e1a3a8ebd33775a3356fc357cc5d9e6c3ec341fd2c42",
+      "end_ms": 710
+    },
+    {
+      "id": 12,
+      "sha256": "5fc1f699f292ac694ef4a5d669e11944f3080d2304683b1e08acdd0cbf9b5597",
+      "end_ms": 1360
+    }
+  ]
+}

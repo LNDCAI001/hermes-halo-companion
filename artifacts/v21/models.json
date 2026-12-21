@@ -1,0 +1,170 @@
+{
+  "qwen3:8b": {
+    "rows": [
+      {
+        "id": 1,
+        "mt_start": 24234.4564176,
+        "translation": 24234.6324534,
+        "en": "Please come in."
+      },
+      {
+        "id": 2,
+        "mt_start": 24234.6324561,
+        "translation": 24234.9315214,
+        "en": "Where is the restroom?"
+      },
+      {
+        "id": 3,
+        "mt_start": 24234.9315238,
+        "translation": 24235.2292638,
+        "en": "Give me some water."
+      },
+      {
+        "id": 4,
+        "mt_start": 24235.229266,
+        "translation": 24235.3992499,
+        "en": "Go left."
+      },
+      {
+        "id": 5,
+        "mt_start": 24235.3992518,
+        "translation": 24235.610496,
+        "en": "Today I'll rest."
+      },
+      {
+        "id": 6,
+        "mt_start": 24235.6104993,
+        "translation": 24235.9350406,
+        "en": "Close the window, please."
+      },
+      {
+        "id": 7,
+        "mt_start": 24235.9350429,
+        "translation": 24236.2301519,
+        "en": "It's raining."
+      },
+      {
+        "id": 8,
+        "mt_start": 24236.2301543,
+        "translation": 24236.4870861,
+        "en": "Shall we leave now?"
+      },
+      {
+        "id": 9,
+        "mt_start": 24236.4870885,
+        "translation": 24236.7334361,
+        "en": "I don't drink coffee."
+      },
+      {
+        "id": 10,
+        "mt_start": 24236.7334388,
+        "translation": 24237.0340161,
+        "en": "I'll call you again tomorrow."
+      },
+      {
+        "id": 11,
+        "mt_start": 24237.0340179,
+        "translation": 24237.2600597,
+        "en": "How much is it?"
+      },
+      {
+        "id": 12,
+        "mt_start": 24237.2600623,
+        "translation": 24237.5972043,
+        "en": "Wait a moment, please."
+      }
+    ],
+    "summary": {
+      "translation": {
+        "n": 12,
+        "p50": 276.02,
+        "p95": 337.14,
+        "max": 337.14
+      }
+    }
+  },
+  "qwen3:0.6b": {
+    "rows": [
+      {
+        "id": 1,
+        "mt_start": 24240.8589567,
+        "translation": 24240.9446749,
+        "en": "Please wait."
+      },
+      {
+        "id": 2,
+        "mt_start": 24240.9446773,
+        "translation": 24241.0233386,
+        "en": "Where is the train?"
+      },
+      {
+        "id": 3,
+        "mt_start": 24241.0233411,
+        "translation": 24241.1162837,
+        "en": "Let me know what you need."
+      },
+      {
+        "id": 4,
+        "mt_start": 24241.1162863,
+        "translation": 24241.221676,
+        "en": "Left me over."
+      },
+      {
+        "id": 5,
+        "mt_start": 24241.2216785,
+        "translation": 24241.3079923,
+        "en": "Today is free."
+      },
+      {
+        "id": 6,
+        "mt_start": 24241.3079954,
+        "translation": 24241.403031,
+        "en": "Close the window."
+      },
+      {
+        "id": 7,
+        "mt_start": 24241.4030334,
+        "translation": 24241.4770866,
+        "en": "It's raining."
+      },
+      {
+        "id": 8,
+        "mt_start": 24241.477089,
+        "translation": 24241.9058968,
+        "en": "Okay, let's break this down. The user is asking if they are going to start now. They want the translation to be in Korean only, and it should be idiomatic. So, \"지금 출발할까요?\" translates to \"Are you going to start now?\" in English. The key here is to keep the speaker as the one asking, so \"you\" is the subject. No commentary is needed, so just the direct translation. I need to"
+      },
+      {
+        "id": 9,
+        "mt_start": 24241.9058994,
+        "translation": 24242.0846917,
+        "en": "It's not time to drink coffee."
+      },
+      {
+        "id": 10,
+        "mt_start": 24242.0846944,
+        "translation": 24242.2272093,
+        "en": "I'll call you tomorrow."
+      },
+      {
+        "id": 11,
+        "mt_start": 24242.2272117,
+        "translation": 24242.3274208,
+        "en": "How much is that?"
+      },
+      {
+        "id": 12,
+        "mt_start": 24242.3274228,
+        "translation": 24242.400293,
+        "en": "Wait for a moment."
+      }
+    ],
+    "summary": {
+      "translation": {
+        "n": 12,
+        "p50": 93.99,
+        "p95": 428.81,
+        "max": 428.81
+      }
+    }
+  }
+}

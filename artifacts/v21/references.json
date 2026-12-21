@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "ko": "어서 오세요.",
+    "en": "Welcome."
+  },
+  {
+    "id": 2,
+    "ko": "역이 어디예요?",
+    "en": "Where is the station?"
+  },
+  {
+    "id": 3,
+    "ko": "물 좀 주세요.",
+    "en": "Please give me some water."
+  },
+  {
+    "id": 4,
+    "ko": "왼쪽으로 가세요.",
+    "en": "Go left."
+  },
+  {
+    "id": 5,
+    "ko": "오늘은 쉬어요.",
+    "en": "We're taking today off."
+  },
+  {
+    "id": 6,
+    "ko": "창문을 닫아 주세요.",
+    "en": "Please close the window."
+  },
+  {
+    "id": 7,
+    "ko": "비가 오고 있어요.",
+    "en": "It's raining."
+  },
+  {
+    "id": 8,
+    "ko": "지금 출발할까요?",
+    "en": "Shall we leave now?"
+  },
+  {
+    "id": 9,
+    "ko": "커피는 안 마셔요.",
+    "en": "I don't drink coffee."
+  },
+  {
+    "id": 10,
+    "ko": "내일 다시 전화할게요.",
+    "en": "I'll call again tomorrow."
+  },
+  {
+    "id": 11,
+    "ko": "얼마예요?",
+    "en": "How much is it?"
+  },
+  {
+    "id": 12,
+    "ko": "잠깐만 기다려 주세요.",
+    "en": "Please wait a moment."
+  }
+]
